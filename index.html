@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blindi</title>
+<meta name="description" content="Blindi is a card game for 3 or 4 players. Vote on a high suit, make consensual blind swaps, and score differences over several hands.">
+<style>
+:root{--bg:#f6f3ee;--fg:#1d1b19;--card:#fff;--line:#d9d2c7;--acc:#3b5bdb;color-scheme:light}
+@media (prefers-color-scheme: dark){:root{--bg:#171513;--fg:#efebe4;--card:#25221f;--line:#3d3833;--acc:#8fa6ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;padding:24px 16px}
+main{max-width:720px;margin:0 auto}
+h1{font-size:40px;margin:0}
+h2{font-size:22px;margin:28px 0 8px}
+.lead{font-size:18px;opacity:.85}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:14px 0}
+a.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px;margin:4px 6px 4px 0;font-weight:600}
+a.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+ol{padding-left:22px}
+li{margin:6px 0}
+.muted{opacity:.7;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Blindi</h1>
+<p class="lead">A card game for 3 or 4 players. Vote on the high suit, trade blind with consent, and score the difference between your cards over several hands.</p>
+
+<div class="panel">
+<a class="btn" href="blindi-bots.html">Play vs bots</a>
+<a class="btn ghost" href="blindi.html">Hot-seat (one device)</a>
+<p class="muted">Vs bots: play against 2 or 3 computer opponents. Hot-seat: pass one device around the table.</p>
+</div>
+
+<h2>How to play</h2>
+<ol>
+<li>Sort a 52-card deck into four suits, leaving out the joker. Aces are 1 or 14. Face cards are 11, 12 and 13.</li>
+<li>Each player takes one card from each suit. With 3 players there are 4 hands, and with 4 players there are 3.</li>
+<li>The starting player proposes a high suit. If everyone agrees, its same-colour partner is low, and the other colour pair is the opposite pair. A rejected suit can't be proposed again in that hand.</li>
+<li>Each player may make up to two swaps per hand. A swap asks another player to exchange a card of an opposite-pair suit, and they must agree. You don't see their card before you decide.</li>
+<li>Each player chooses 1 or 14 for their Aces at the reveal.</li>
+<li>Score the hand. A positive hand scores high minus low, plus 10 if the opposite pair matches. A negative hand multiplies the high-low gap by the opposite pair's spread divided by 3, rounded toward zero (minimum 1), and a matching opposite pair scores 10.</li>
+<li>Play until the deck can't be dealt evenly. The highest total wins. A tie goes to the player with the lower total of high cards.</li>
+</ol>
+
+<h2>Feedback</h2>
+<p>This is an early version, so rule questions and bugs are welcome.</p>
+</main>
+</body>
+</html>
